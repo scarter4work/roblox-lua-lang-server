@@ -1,0 +1,24 @@
+{
+  "luau": {
+    "command": "luau-lsp",
+    "args": ["lsp"],
+    "extensionToLanguage": {
+      ".lua": "luau",
+      ".luau": "luau"
+    },
+    "transport": "stdio",
+    "initializationOptions": {
+      "luau-lsp": {
+        "platform": {
+          "type": "roblox"
+        },
+        "sourcemap": {
+          "enabled": true,
+          "autogenerate": false
+        }
+      }
+    },
+    "settings": {},
+    "maxRestarts": 3
+  }
+}
